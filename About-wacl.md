@@ -32,7 +32,7 @@ More extensions can easily be included and used. C extensions can be compiled wi
 But be aware that including extensions is a tradeoff: for the additional functionality you pay with a larger download size. The really useful tDOM extension for instance increases the Wacl distribution by not less than 400kB, which must be downloaded  to the users client when (s)he wants to run a wacl based application, and this can be painful with lower bandwidth. Thus it is better to limit the number of packages to what is necessary rather than to build a batteries included distribution which contains everything.
 
 ### Getting excited
-You can try it out [here](https://ecky-l.github.io/wacl/). You can download the precompiled version with the index page to play on your own webpage by downloading the precompiled binary from [here](https://fossil.e-lehmann.de/releases/wacl/wacl.zip). Both of these pages require a recent browser with webassembly support:
+You can try it out [here](https://ecky-l.github.io/wacl/). You can download the precompiled version with the index page to play on your own webpage by downloading the precompiled binary from [here](https://ecky-l.github.io/wacl/releases/wacl.zip). Both of these pages require a recent browser with webassembly support:
 
 * Mozilla Firefox >= 52.0
 * Google Chrome >= 57.0
