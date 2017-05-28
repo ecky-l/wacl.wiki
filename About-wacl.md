@@ -25,7 +25,7 @@ The following extensions are included in Wacl
 * [html](http://core.tcl.tk/tcllib/doc/tcllib-1-18/embedded/www/tcllib/files/modules/html/html.html) from tcllib
 * [javascript](http://core.tcl.tk/tcllib/doc/tcllib-1-18/embedded/www/tcllib/files/modules/javascript/javascript.html) from tcllib
 * [ncgi](http://core.tcl.tk/tcllib/doc/tcllib-1-18/embedded/www/tcllib/files/modules/ncgi/ncgi.html) as dependency for html
-* [r_json](https://github.com/RubyLane/rl_json/) A Tcl_Obj type for efficient JSON parsing and generation
+* [rl_json](https://github.com/RubyLane/rl_json/) A Tcl_Obj type for efficient JSON parsing and generation
 
 More extensions can easily be included and used. C extensions can be compiled with Emscripten (with USE_TCL_STUBS disabled and statically initialized via waclAppInit()) and Tcl extensions can be included in the library virtual filesystem.
 
